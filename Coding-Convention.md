@@ -1,1 +1,7 @@
-Welcome to the covid-letter-web wiki!
+## 변수명
+
+
+## 이벤트
+
+
+## 스타일링
